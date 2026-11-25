@@ -58,6 +58,14 @@ Claude Code의 `/deep-research`, `/goal`과 [ponytail](https://github.com/Dietri
 
 ---
 
+## 🤝 Open Source Contributions
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| [hackmdio/hackmd-cli](https://github.com/hackmdio/hackmd-cli) | `config` 커맨드 추가 ([#117](https://github.com/hackmdio/hackmd-cli/pull/117), closes [#45](https://github.com/hackmdio/hackmd-cli/issues/45)) | ✅ Merged |
+
+---
+
 ## 📦 Featured Projects
 
 <table>
