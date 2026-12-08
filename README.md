@@ -4,10 +4,8 @@
 
 ### Backend Developer | Java & Spring Boot Enthusiast
 
-*A traveler who loves nature, stars, and books*
-
-[![Email](https://img.shields.io/badge/Email-dev.skyachieve91@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dev.skyachieve91@gmail.com)
-
+*A traveler who loves nature, stars, and books*<br/>
+*viva la vida*
 </div>
 
 ---
